@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+PyMuPDF
+sentence-transformers
+faiss-cpu
+google-generativeai
+torch
+openai-whisper
+pdf2image
+pytesseract
+pypdf
+openai
